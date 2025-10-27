@@ -1,0 +1,19 @@
+
+# Message Enum
+
+Example values are,
+
+## Enumeration
+
+`MessageEnum`
+
+## Fields
+
+| Name |
+|  --- |
+| `ENUM_PAYMENT_FAILED_TO_BE_AUTHORIZED` |
+| `ENUM_TOKEN_IS_UNRECOGNIZED` |
+| `ENUM_THE_TRANSACTION_REFERENCE_IS_A_DUPLICATE` |
+| `ENUM_THE_TRANSACTION_HAS_ALREADY_BEEN_PROCESSED` |
+| `ENUM_CURRENCY_NOT_SUPPORTED` |
+
